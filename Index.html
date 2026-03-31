@@ -1,0 +1,76 @@
+index. html
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIGMA Sports House</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #c4b5fd, #7c3aed);
+    color: white;
+}
+header {
+    text-align: center;
+    padding: 20px;
+    font-size: 2em;
+    font-weight: bold;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+nav button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: white;
+    color: #7c3aed;
+    cursor: pointer;
+}
+section {
+    display: none;
+    padding: 20px;
+}
+.active {
+    display: block;
+}
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 8px;
+    border: none;
+}
+button.submit {
+    background: #4ade80;
+    color: black;
+}
+#unicorn {
+    position: fixed;
+    top: -150px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 80px;
+    transition: top 1s ease;
+}
+</style>
+</head>
+<body><div id="unicorn">🦄</div><header>SIGMA Sports House</header><nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('about')">About</button>
+<button onclick="showPage('gallery')">Daily Proof</button>
+<button onclick="s
